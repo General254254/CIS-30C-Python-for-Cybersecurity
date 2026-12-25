@@ -1,4 +1,4 @@
-import os
+import os1
 import sys
 print(f"Version: {sys.version}")
 print(f"Platform {sys.platform}")

@@ -3,11 +3,11 @@ pwd = os.getcwd()
 list_directory = os.listdir(pwd)
 
 for directory in list_directory:
-    #print('[+]',directory)
+    print('[+]',directory)
 
 for root, directories, files in os.walk(".", topdown = False):
     for file_entry in files:
-       # print('[+]',os.path.join(root,file_entry))
+        print('[+]',os.path.join(root,file_entry))
     for name in directories:
-      #  print('[+]',name)
+        print('[+]',name)
 
